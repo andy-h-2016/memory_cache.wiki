@@ -12,6 +12,7 @@ Cache, a Remember the Milk clone, is an application that unloads the burden of r
   * Users can delete their own tasks.
   * Users can view all tasks' titles in a neat display.
   * Users can bring up a view of each task's properties by clicking the task. 
+  * Users can add task properties using drop-down menus during creation.
 
 **4. Lists (04/09/2021, 2 days)**
   * Users can create lists and edit the titles of their lists while logged in.
@@ -34,3 +35,11 @@ Cache, a Remember the Milk clone, is an application that unloads the burden of r
 **6.5 Polish CSS styling (04/16/2021, 1.5 days)**
 
 **7. Production README (04/16/2021, .5 days)**
+
+## Bonus
+**B1. Autocomplete SmartAdd of task properties
+  * Form input for task creation parses input for special characters (e.g. !) that correspond to task properties.
+  * input of special characters triggers a real-time drop-down menu that can auto-fill the form input.
+
+**B2. Subtasks
+  * Subtasks can be CRUD for each task.
