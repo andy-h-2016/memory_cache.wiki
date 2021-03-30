@@ -37,7 +37,7 @@
 | `created_at`    | datetime      | not null                           |
 | `updated_at`    | datetime      | not null  
 
-* index on `user_id`
+* index on `[:title, :list_id], unique: true`
   * `user_id` references `users`
 * index on `list_id`
   * `list_id` references `lists`
@@ -65,6 +65,6 @@
 
 * index on `user_id`
   * `user_id` references `users`
-* index on `title, unique: true`
+* index on `[:user_id, :title], unique: true`
 
 
