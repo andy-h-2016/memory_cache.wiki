@@ -19,6 +19,8 @@
 * index on `session_token, unique: true`
 
 
+
+
 ## `tasks`
 ***
 
@@ -46,6 +48,8 @@
 * index on `completed`
 * index on `estimate`
   * estimate is estimated time to perform the task, measured in minutes.
+
+
 
 
 ## `lists`
