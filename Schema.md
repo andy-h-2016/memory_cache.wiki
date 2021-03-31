@@ -28,7 +28,7 @@
 |-----------------|---------------|------------------------------------|
 | `id`            | integer       | not null, primary key              |
 | `user_id`       | integer       | not null, indexed, foreign key     |
-| `list_id`       | integer       | indexed, foreign key               |
+| `list_id`       | integer       | not null, indexed, foreign key               |
 | `title`         | string        | not null, indexed, unique          |
 | `due_date`      | datetime      | not null, indexed                  |
 | `priority`      | integer       | not null, indexed, default = 4     |
@@ -41,7 +41,7 @@
   * `user_id` references `users`
 * index on `list_id`
   * `list_id` references `lists`
-  * `list_id` is optional; tasks without a `list_id` will show up in the "Inbox" view
+  * `list_id` defaults to the id of the user's inbox list, which is created when they create an account
 * index on `title, unique: true`
 * index on `due_date`
 * index on `priority`
