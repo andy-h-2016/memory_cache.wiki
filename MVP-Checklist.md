@@ -1,6 +1,7 @@
 Cache, a Remember the Milk clone, is an application that unloads the burden of remembering tasks onto a user-friendly system that automatically shows what tasks are coming up, and provides functionality for further organization.
 
 **1. Hosting on Heroku (04/05/2021)**
+
 **2. New account creation, login, and demo login (04/07/2021, 2 days)**
   * Users can create an account, log in, log out, and delete their own account.
   * Users can use a demo login to try the site
