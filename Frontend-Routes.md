@@ -9,7 +9,7 @@
 * `/list/:listId`
   * `TasksIndex`
   * `ListSummary`
-* `/list/:listId/:taskId
+* `/list/:listId/:taskId`
   * `TaskDetails`
 * `/settings`
   * `UserSettings`
