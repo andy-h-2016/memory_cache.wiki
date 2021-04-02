@@ -8,22 +8,21 @@
 ## API Endpoints
 
 ***
-`**users**`
+**`users`**
 * `POST /api/users` - sign up
 
-`**session**`
+**`session`**
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-`**lists**`
+**`lists`**
 * `GET api/lists` - return all lists to populate nav bar
 * `GET api/lists/:id` - return all tasks on the list.
 * `POST api/lists` - create a new list
 * `DELETE api/lists/:id` - delete a list
 * `PATCH api/lists/:id` - edit a list
 
-
-`**tasks**`
+**`tasks`**
 * `GET api/tasks/:id` - return details for a given task
 * `POST api/tasks` - create a new task
 * `DELETE api/tasks/:id` - delete a task
