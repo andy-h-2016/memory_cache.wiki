@@ -19,7 +19,7 @@
         userId: 1,
         listId: 1,
         title: "Mow the lawn",
-        due_date: "2021-04-16T03:17:17.149Z",
+        dueDate: "2021-04-16T03:17:17.149Z",
         priority: 4,
         completed: false,
         estimate: null
@@ -29,7 +29,7 @@
         userId: 1,
         listId: 2,
         title: "Take the red pill"
-        due_date: "2021-04-17T03:17:17.149Z",
+        dueDate: "2021-04-17T03:17:17.149Z",
         priority: 4,
         completed: false,
         estimate: nuill
@@ -39,7 +39,7 @@
         userId: 1,
         listId: 2,
         title: "Plan for tutoring session",
-        due_date: "2021-04-18T03:17:17.149Z",
+        dueDate: "2021-04-18T03:17:17.149Z",
         priority: 3,
         completed: true,
         estimate: null
@@ -49,7 +49,7 @@
         userId: 2,
         listId: 3,
         title: "Smile",
-        due_date: "2021-04-16T03:17:17.149Z",
+        dueDate: "2021-04-16T03:17:17.149Z",
         priority: 1,
         completed: true,
         estimate: 60
@@ -59,7 +59,7 @@
         userId: 2,
         listId: 4,
         title: "Say hello",
-        due_date: "2021-04-18T03:17:17.149Z",
+        dueDate: "2021-04-18T03:17:17.149Z",
         priority: 2,
         completed: false,
         estimate: 10
