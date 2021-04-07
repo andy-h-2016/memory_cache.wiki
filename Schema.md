@@ -28,7 +28,7 @@
 |-----------------|---------------|------------------------------------|
 | `id`            | integer       | not null, primary key              |
 | `user_id`       | integer       | not null, indexed, foreign key     |
-| `list_id`       | integer       | not null, indexed, foreign key               |
+| `list_id`       | integer       | not null, indexed, foreign key     |
 | `title`         | string        | not null, indexed, unique          |
 | `due_date`      | datetime      | not null, indexed                  |
 | `priority`      | integer       | not null, indexed, default = 4     |
@@ -42,7 +42,7 @@
 * index on `list_id`
   * `list_id` references `lists`
   * `list_id` defaults to the id of the user's inbox list, which is created when they create an account
-* index on `title, unique: true`
+* index on `title`
 * index on `due_date`
 * index on `priority`
   * values are 1-4, with 1 having the highest priority, and 4 to mean "No Priority"
