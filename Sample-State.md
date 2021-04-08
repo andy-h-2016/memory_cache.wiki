@@ -92,7 +92,8 @@
   errors: {
     userErrors: [],
     sessionErrors: [],
-    postErrors: []
+    listErrors: [],
+    taskErrors: []
   }
 }
 
