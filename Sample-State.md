@@ -32,7 +32,7 @@
         dueDate: "2021-04-17T03:17:17.149Z",
         priority: 4,
         completed: false,
-        estimate: nuill
+        estimate: null
       },
       3: {
         id: 3,
@@ -89,6 +89,11 @@
   session: {
     currentUser: 1
   },
+  ui: {
+    dropdown: 5,
+    modal: {
+      active: 'rename',
+      props: 
   errors: {
     userErrors: [],
     sessionErrors: [],
